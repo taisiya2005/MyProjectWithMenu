@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MyProjectWithMenu</string>
+    <dimen name="ball_width">101.5dp</dimen>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/menuFragment">
+    <fragment
+        android:id = "@+id/menuFragment"
+        android:name="com.example.myprojectwithmenu.Menu"
+        android:label="Menu"
+        tools:layout="@layout/menu">
+        <action
+            android:id="@+id/action_menu_to_proximity"
+            app:destination="@+id/proximityFragment"/>
+        <action
+            android:id="@+id/action_menu_to_light_sensor"
+            app:destination="@+id/lightFragment"/>
+        <action
+            android:id="@+id/action_menu_to_accelerometer"
+            app:destination="@+id/accelerometerFragment"/>
+    </fragment>
+    <fragment
+        android:id="@+id/proximityFragment"
+        android:name="com.example.myprojectwithmenu.Proximity"
+        android:label="Proximity"
+        tools:layout="@layout/proximity"/>
+
+
+    <fragment
+        android:id="@+id/lightFragment"
+        android:name="com.example.myprojectwithmenu.LightSensor"
+        android:label="LightSensor"
+        tools:layout="@layout/light_sensor"
+        />
+    <fragment
+        android:id="@+id/accelerometerFragment"
+        android:name="com.example.myprojectwithmenu.Accelerometer"
+        android:label="Accelerometer"
+        tools:layout="@layout/accelerometer"/>
+
+
+
+
+</navigation>
